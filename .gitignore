@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Data (O pulo do gato: não versionar o DW pesado)
+data/*.csv
+data/dw/*.csv
+
+# Docs/Outputs
+docs/*.png
+docs/*.jpg
+
+# IDEs
+.vscode/
+.idea/
